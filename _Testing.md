@@ -1,1 +1,0 @@
-Some tools and notes about testing the IDE
