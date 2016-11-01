@@ -14,7 +14,7 @@ There are just a couple of things to do before you install the IDE 2.0. You can 
 This step is optional, but you can go ahead and uninstall your current version of the IDE however this is normall acheived on your operating system. Note that simply uninstalling the Learn IDE **does not** uninstall the `integrated-learn-environment` package, you must complete that step seperately.
 
 ## Install the Learn IDE 2.0
-The preferred installation is to simply grab your platform's installer from learn.co/ide/download.
+The preferred installation is to simply grab your platform's installer from https://learn.co/ide/download.
 
 However, if you are looking for an alternative, you can build from source or select your preferred installer from the [latest release](https://github.com/learn-co/learn-ide/releases/current).
 
