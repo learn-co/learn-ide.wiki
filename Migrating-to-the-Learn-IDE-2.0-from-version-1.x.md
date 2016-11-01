@@ -8,12 +8,12 @@ This can also be completed after you've installed 2.0, but it will make a much s
   4. If for any reason this doesn't work, simply try disabling the package instead, which will suffice
 
 ### Uninstall the Learn IDE
-This step is optional, but you can go ahead and uninstall your current version of the IDE however this is normall acheived on your operating system. Note that simply uninstalling the Learn IDE **does not** uninstall the `integrated-learn-environment` package, you must complete that step seperately.
+This step is optional, but you can go ahead and uninstall your current version of the IDE however this is normally achieved on your operating system. Note that simply uninstalling the Learn IDE **does not** uninstall the `integrated-learn-environment` package, you must complete that step separately.
 
 ### Install the Learn IDE 2.0
 The preferred installation is to simply grab your platform's installer from https://learn.co/ide/download.
 
-However, if you are looking for an alternative, you can build from source or select your preferred installer from the [latest release](https://github.com/learn-co/learn-ide/releases/current).
+However, if you are looking for an alternative, you can build from source or select your preferred installer from the [latest release](https://github.com/learn-co/learn-ide/releases/current) (recommended for linux users).
 
-Further still, if you are currently an Atom user and would prefer not to install the Learn IDE as a seperate app, you can simply install the necessary packages to get up and running. You will need to disable Atom's `tree-view` package, and install both the `learn-ide` and the `learn-ide-tree` packages either through the GUI package manager or with `apm`.
+Further still, if you are currently an Atom user and would prefer not to install the Learn IDE as a separate app, you can simply install the necessary packages to get up and running. You will need to disable Atom's `tree-view` package, and install both the `learn-ide` and the `learn-ide-tree` packages either through the GUI package manager or using `apm`.
 
