@@ -1,5 +1,5 @@
 ### Uninstall the `integrated-learn-environment` package
-You can also complete these steps after you've installed 2.0, but it will make a much smoother transition if it's done ahead of time.
+This can also be completed after you've installed 2.0, but it will make a much smoother transition if it's done ahead of time.
   1. Launch your current version of the IDE
   2. Open the package manager:
     - Open Atom settings (via the application menu: `Atom > Preferences...`)
